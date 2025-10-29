@@ -31,6 +31,6 @@ manideep2009009@gmail.com
 
 ⚡ Fun Fact
 
-I believe every small line of code can make a big difference — especially when it automates something boring!
+I believe every small line of code can make a big difference  especially when it automates something boring!
 
 ⭐ Thanks for visiting my profile! Have a great day and happy coding! 🚀
