@@ -1,36 +1,29 @@
-Hi there 👋 I'm Manideep Sama
+Manideep Sama
+Second-Year Bachelor of Engineering Student
 
-💻 2nd-year BE Student passionate about exploring the world of programming, AI, and data-driven technologies.
-🌟 I love learning new tools, building creative projects, and solving real-world problems through code.
+I am a motivated engineering student with a strong interest in programming, artificial intelligence, and data-driven technologies. I focus on building practical solutions and continuously improving my technical skill set through hands-on projects.
 
-🔭 Projects
+Projects
 
-🧠 Data Analyser
-: A Python-based project focused on extracting insights from data using analytics techniques.
+Data Analyser
+Developed a Python-based application to extract insights from datasets using analytical techniques and visualization tools.
 
-💊 Trust Meds Scan
-: A project that promotes medical transparency and safe drug verification.
+Trust Meds Scan
+Designed a project aimed at improving medical transparency by enabling safer drug verification.
 
-🌱 Currently Learning
+Currently Learning
 
-Artificial Intelligence
+C++
 
-Data Science
+Technical Skills
 
-Advanced Python libraries for data analysis (NumPy, Pandas, Matplotlib)
+Programming Languages: Python, Java, JavaScript, TypeScript, C
+Web Technologies: HTML, CSS, JSX
+Databases: MySQL,Oracle
+Tools: Git
+Core Concepts: Artificial Neural Networks (ANN), Convolutional Neural Networks (CNN)
 
-💡 Skills
+Contact
 
-Python · Java · JavaScript · C · HTML · CSS
-
-📫 Connect with Me
-
-GitHub: @ManideepSama525
-
-manideep2009009@gmail.com
-
-⚡ Fun Fact
-
-I believe every small line of code can make a big difference  especially when it automates something boring!
-
-⭐ Thanks for visiting my profile! Have a great day and happy coding! 🚀
+GitHub: https://github.com/ManideepSama525
+Email: manideep2009009@gmail.com
