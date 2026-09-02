@@ -1,5 +1,5 @@
 Manideep Sama
-Second-Year Bachelor of Engineering Student
+Third-Year Bachelor of Engineering Student
 
 I am a motivated engineering student with a strong interest in programming, artificial intelligence, and data-driven technologies. I focus on building practical solutions and continuously improving my technical skill set through hands-on projects.
 
@@ -26,4 +26,4 @@ Core Concepts: Artificial Neural Networks (ANN), Convolutional Neural Networks (
 Contact
 
 GitHub: https://github.com/ManideepSama525
-Email: manideep2009009@gmail.com
+Email: manideepsama16@gmail.com
